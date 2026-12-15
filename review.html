@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leave a Review | Radiance Plus Educational Resource</title>
+<meta name="description" content="Share your experience with Radiance Plus Educational Resource.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://radianceplusedu.com/review.html">
+<link rel="icon" type="image/png" href="radianceplus-logo-mark.png">
+<link rel="apple-touch-icon" href="radianceplus-logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .rv-hero{background:radial-gradient(120% 90% at 80% 10%, var(--plum) 0%, var(--ink) 62%);color:var(--cream);padding:140px 0 120px}
+  .rv-hero h1{font-family:'Fraunces',serif;font-weight:450;font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.1;letter-spacing:-.01em;max-width:18ch}
+  .rv-hero h1 em{color:var(--violet-soft);font-style:italic}
+  .rv-hero p{margin-top:16px;max-width:50ch;font-size:1.1rem;line-height:1.6;opacity:.85}
+  .rv-wrap{margin-top:-70px;padding-bottom:80px;position:relative;z-index:2}
+  .rv-card{max-width:640px;margin:0 auto;background:#fff;border:2px solid var(--ink);border-radius:24px;box-shadow:10px 10px 0 var(--violet-soft);padding:34px 30px}
+  .rv-field{margin-bottom:20px}
+  .rv-field label,.rv-field legend{display:block;font:600 .95rem 'Work Sans',sans-serif;margin-bottom:8px;padding:0}
+  .rv-field input[type=text],.rv-field select,.rv-field textarea{width:100%;font:400 1rem 'Work Sans',sans-serif;color:var(--ink);padding:12px 14px;border:1.5px solid #cfc8e6;border-radius:12px;background:#fff}
+  .rv-field textarea{min-height:130px;resize:vertical}
+  .rv-field input:focus,.rv-field select:focus,.rv-field textarea:focus{outline:2px solid var(--violet);border-color:var(--violet)}
+  .rv-field fieldset{border:0;padding:0;margin:0}
+  .rv-stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:4px}
+  .rv-stars input{position:absolute;opacity:0;width:1px;height:1px}
+  .rv-stars label{font-size:2.4rem;line-height:1;color:#d9d3ee;cursor:pointer;margin:0;transition:color .15s,transform .15s}
+  .rv-stars label:hover,.rv-stars label:hover ~ label,.rv-stars input:checked ~ label{color:#F2B035}
+  .rv-stars label:hover{transform:scale(1.12)}
+  .rv-stars input:focus-visible + label{outline:2px solid var(--violet);border-radius:6px}
+  .rv-hint{font:400 .85rem 'Work Sans',sans-serif;opacity:.65;margin-top:6px}
+  .rv-field label.rv-check{display:flex;gap:10px;align-items:flex-start;font:400 .95rem/1.45 'Work Sans',sans-serif;margin:0}
+  .rv-check input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--violet)}
+  .rv-err{display:none;color:#B3261E;font:500 .92rem 'Work Sans',sans-serif;margin:0 0 14px}
+  .rv-submit{width:100%;border:0;cursor:pointer;font-size:1.05rem;padding:15px 20px}
+  .rv-note{margin-top:14px;text-align:center;font:400 .85rem/1.5 'Work Sans',sans-serif;opacity:.65}
+  .rv-thanks{display:none;text-align:center;padding:10px 0}
+  .rv-thanks h2{font-family:'Fraunces',serif;font-weight:450;font-size:1.9rem;margin-bottom:10px}
+  .rv-thanks p{line-height:1.6;margin-bottom:18px}
+  .rv-hp{position:absolute;left:-9999px}
+  @media (max-width:520px){.rv-card{padding:26px 18px;box-shadow:6px 6px 0 var(--violet-soft)}.rv-stars label{font-size:2.1rem}}
+</style>
+</head>
+<body>
+
+<header id="site-header">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo"><img src="radianceplus-logo-mark.png" alt="Radiance Plus logo" class="logo-mark">Radiance Plus</a>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="index.html#services">Services</a>
+      <a href="UgofunmiBaderin.html">Portfolio</a>
+      <a href="resources.html">Resources</a>
+      <a href="index.html#contact" class="nav-cta">Book a Session</a>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-menu" id="closeMenu" aria-label="Close menu">&times;</button>
+  <a href="index.html">Home</a>
+  <a href="index.html#services">Services</a>
+  <a href="UgofunmiBaderin.html">Portfolio</a>
+  <a href="resources.html">Resources</a>
+  <a href="index.html#contact" class="nav-cta">Book a Session</a>
+</div>
+
+<main>
+  <section class="rv-hero">
+    <div class="wrap">
+      <h1>Tell us how we <em>did</em></h1>
+      <p>Your honest words help other parents, teachers and schools find the right support. It takes about a minute.</p>
+    </div>
+  </section>
+
+  <section class="rv-wrap">
+    <div class="wrap">
+      <div class="rv-card">
+        <form id="rvForm" novalidate>
+          <div class="rv-field">
+            <fieldset>
+              <legend>Your rating</legend>
+              <div class="rv-stars" id="rvStars">
+                <input type="radio" name="rating" id="s5" value="5"><label for="s5" title="5 stars - Excellent" aria-label="5 stars">★</label>
+                <input type="radio" name="rating" id="s4" value="4"><label for="s4" title="4 stars - Very good" aria-label="4 stars">★</label>
+                <input type="radio" name="rating" id="s3" value="3"><label for="s3" title="3 stars - Good" aria-label="3 stars">★</label>
+                <input type="radio" name="rating" id="s2" value="2"><label for="s2" title="2 stars - Fair" aria-label="2 stars">★</label>
+                <input type="radio" name="rating" id="s1" value="1"><label for="s1" title="1 star - Poor" aria-label="1 star">★</label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="rv-field">
+            <label for="rvName">Your name</label>
+            <input type="text" id="rvName" autocomplete="name" placeholder="e.g. Mrs. Adeyemi" maxlength="80">
+          </div>
+          <div class="rv-field">
+            <label for="rvRole">You are a</label>
+            <select id="rvRole">
+              <option>Parent</option><option>Teacher</option><option>School owner or leader</option><option>Student</option><option>Customer</option><option>Other</option>
+            </select>
+          </div>
+          <div class="rv-field">
+            <label for="rvService">What did you use? <span style="font-weight:400;opacity:.6">(optional)</span></label>
+            <select id="rvService">
+              <option value="">Choose one</option><option>Bookshop</option><option>Educational materials</option><option>Teens Ministry</option><option>Educational consultancy or training</option><option>Ebooks</option><option>Other</option>
+            </select>
+          </div>
+          <div class="rv-field">
+            <label for="rvText">Your review</label>
+            <textarea id="rvText" placeholder="Tell us what you liked and how we helped you." maxlength="800"></textarea>
+          </div>
+          <div class="rv-field">
+            <label class="rv-check"><input type="checkbox" id="rvOk" checked><span>Radiance Plus may show my review and first name on its website.</span></label>
+          </div>
+          <p class="rv-err" id="rvErr" role="alert"></p>
+          <button type="submit" class="btn btn-primary rv-submit">Send my review on WhatsApp</button>
+          <p class="rv-note">This opens WhatsApp with your review ready to send. Just tap Send.</p>
+        </form>
+        <div class="rv-thanks" id="rvThanks">
+          <h2>Thank you! 🙏</h2>
+          <p>WhatsApp should have opened with your review. Tap <b>Send</b> to finish. If it didn't open, use the button below.</p>
+          <a href="#" id="rvAgain" class="btn btn-primary" target="_blank" rel="noopener">Open WhatsApp</a>
+          <p class="rv-note"><a href="index.html">Back to the homepage</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo"><img src="radianceplus-logo-mark.png" alt="Radiance Plus logo">Radiance Plus</div>
+        <div>Educational Resource — bookshop, materials &amp; consultancy for schools and educators.</div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="UgofunmiBaderin.html">Portfolio</a>
+        <a href="resources.html">Resources</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/share/1AVzqr1YQU/" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3H13.5V8.5c0-.9.25-1.5 1.55-1.5H16.5V4.35C16.2 4.3 15.2 4.2 14 4.2c-2.4 0-4 1.45-4 4.1V10.5H7.5v3H10V21h3.5z"/></svg>
+        </a>
+        <a href="https://instagram.com/ugofunmi1" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="0.8" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Radiance Plus Educational Resource. All rights reserved. ... adding value.</span>
+      <span>Designed for educators, everywhere — by Tahir Adeleye.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const NUMBER = '2348029513764'; // 0802 951 3764
+  const $ = id => document.getElementById(id);
+
+  // header + mobile menu
+  const header = $('site-header');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll); onScroll();
+  $('burgerBtn').addEventListener('click', () => $('mobileMenu').classList.add('open'));
+  $('closeMenu').addEventListener('click', () => $('mobileMenu').classList.remove('open'));
+  $('mobileMenu').querySelectorAll('a').forEach(a => a.addEventListener('click', () => $('mobileMenu').classList.remove('open')));
+
+  $('rvForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const rating = (document.querySelector('input[name=rating]:checked') || {}).value;
+    const name = $('rvName').value.trim();
+    const text = $('rvText').value.trim();
+    const err = $('rvErr');
+    let msg = '';
+    if(!rating) msg = 'Please choose a star rating.';
+    else if(!name) msg = 'Please enter your name.';
+    else if(text.length < 10) msg = 'Please write a short review (at least a few words).';
+    if(msg){ err.textContent = msg; err.style.display = 'block'; return; }
+    err.style.display = 'none';
+
+    const stars = '★'.repeat(+rating) + '☆'.repeat(5 - rating);
+    const service = $('rvService').value;
+    const lines = [
+      'New review for Radiance Plus',
+      'Rating: ' + stars + ' (' + rating + '/5)',
+      'Name: ' + name,
+      'Role: ' + $('rvRole').value
+    ];
+    if(service) lines.push('Used: ' + service);
+    lines.push('Review: ' + text);
+    lines.push('OK to show on the website: ' + ($('rvOk').checked ? 'Yes' : 'No'));
+    const url = 'https://wa.me/' + NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
+
+    $('rvAgain').href = url;
+    $('rvForm').style.display = 'none';
+    $('rvThanks').style.display = 'block';
+    window.scrollTo({top: 0, behavior: 'smooth'});
+    window.open(url, '_blank', 'noopener');
+  });
+</script>
+</body>
+</html>
