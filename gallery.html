@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Radiance Plus Educational Resource</title>
+<meta name="description" content="Photos from Radiance Plus Educational Resource, Karu, Abuja: books, toys and learning materials, events and awards.">
+<link rel="canonical" href="https://radianceplusedu.com/gallery.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gallery | Radiance Plus Educational Resource">
+<meta property="og:description" content="Moments from our bookshop, trainings, events and Teens Ministry.">
+<meta property="og:url" content="https://radianceplusedu.com/gallery.html">
+<link rel="icon" type="image/png" href="radianceplus-logo-mark.png">
+<link rel="apple-touch-icon" href="radianceplus-logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .gal-hero{background:radial-gradient(120% 90% at 80% 10%, var(--plum) 0%, var(--ink) 62%);color:var(--cream);padding:140px 0 70px}
+  .gal-hero h1{font-family:'Fraunces',serif;font-weight:450;font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.08;letter-spacing:-.01em;max-width:16ch}
+  .gal-hero h1 em{color:var(--violet-soft);font-style:italic}
+  .gal-hero p{margin-top:18px;max-width:52ch;font-size:1.1rem;line-height:1.6;opacity:.85}
+  .gal-wrap{padding:44px 0 80px}
+  .gal-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+  .gal-tab{border:2px solid var(--ink);background:transparent;color:var(--ink);font:500 .95rem 'Work Sans',sans-serif;padding:9px 18px;border-radius:999px;cursor:pointer}
+  .gal-tab:hover{border-color:var(--violet);color:var(--violet)}
+  .gal-tab.on{background:var(--ink);color:var(--cream)}
+  .gal-grid{columns:3 240px;column-gap:14px}
+  .gal-item{position:relative;display:block;width:100%;margin:0 0 14px;padding:0;border:0;cursor:pointer;border-radius:14px;overflow:hidden;background:var(--cream-dim);break-inside:avoid}
+  .gal-item img{width:100%;height:auto;display:block;transition:transform .35s ease}
+  .gal-item:hover img{transform:scale(1.05)}
+  .gal-item span{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;text-align:left;color:#fff;font:500 .88rem/1.35 'Work Sans',sans-serif;background:linear-gradient(transparent,rgba(25,23,48,.82));opacity:0;transition:opacity .25s}
+  .gal-item:hover span,.gal-item:focus-visible span{opacity:1}
+  @media (hover:none){.gal-item span{opacity:1}}
+  .gal-empty{display:none;text-align:center;padding:60px 20px;border:2px dashed var(--violet-soft);border-radius:18px;font-size:1.05rem;line-height:1.6}
+  .gal-empty b{display:block;font-family:'Fraunces',serif;font-size:1.5rem;font-weight:450;margin-bottom:8px}
+  .gal-cta{margin-top:48px;text-align:center}
+  /* lightbox */
+  .lb{position:fixed;inset:0;z-index:9999;display:none;flex-direction:column;align-items:center;justify-content:center;background:rgba(15,13,30,.94);padding:56px 14px 18px}
+  .lb.open{display:flex}
+  .lb img{max-width:100%;max-height:calc(100vh - 150px);max-height:calc(100dvh - 150px);object-fit:contain;border-radius:8px}
+  .lb-cap{margin-top:14px;color:#fff;text-align:center;font:400 1rem/1.5 'Work Sans',sans-serif;max-width:640px}
+  .lb-count{margin-top:4px;color:rgba(255,255,255,.55);font:500 .82rem 'Work Sans',sans-serif}
+  .lb button{position:absolute;border:0;cursor:pointer;color:#fff;background:rgba(255,255,255,.14);width:44px;height:44px;border-radius:50%;font-size:1.6rem;line-height:1}
+  .lb button:hover{background:rgba(255,255,255,.28)}
+  .lb-x{top:12px;right:12px}.lb-p{left:10px;top:50%;transform:translateY(-50%)}.lb-n{right:10px;top:50%;transform:translateY(-50%)}
+  @media (max-width:600px){.gal-grid{columns:2;column-gap:10px}.gal-item{margin-bottom:10px}.lb-p,.lb-n{top:auto;bottom:14px;transform:none}.lb-p{left:14px}.lb-n{right:14px}}
+</style>
+</head>
+<body>
+
+<header id="site-header">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo"><img src="radianceplus-logo-mark.png" alt="Radiance Plus logo" class="logo-mark">Radiance Plus</a>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="index.html#services">Services</a>
+      <a href="UgofunmiBaderin.html">Portfolio</a>
+      <a href="resources.html">Resources</a>
+      <a href="index.html#contact" class="nav-cta">Book a Session</a>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-menu" id="closeMenu" aria-label="Close menu">&times;</button>
+  <a href="index.html">Home</a>
+  <a href="index.html#services">Services</a>
+  <a href="UgofunmiBaderin.html">Portfolio</a>
+  <a href="resources.html">Resources</a>
+  <a href="index.html#contact" class="nav-cta">Book a Session</a>
+</div>
+
+<main>
+  <section class="gal-hero">
+    <div class="wrap">
+      <h1>Moments from <em>Radiance Plus</em></h1>
+      <p>Our bookshop shelves, learning materials and moments from Radiance Plus.</p>
+    </div>
+  </section>
+
+  <section class="gal-wrap">
+    <div class="wrap">
+      <div class="gal-tabs" id="galTabs" role="tablist" aria-label="Photo categories"></div>
+      <div class="gal-grid" id="galGrid"></div>
+      <div class="gal-empty" id="galEmpty"><b>Photos coming soon</b>We are putting our best moments together. Please check back shortly.</div>
+      <div class="gal-cta"><a href="index.html#contact" class="btn btn-primary">Get in touch</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo"><img src="radianceplus-logo-mark.png" alt="Radiance Plus logo">Radiance Plus</div>
+        <div>Educational Resource — bookshop, materials &amp; consultancy for schools and educators.</div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="UgofunmiBaderin.html">Portfolio</a>
+        <a href="resources.html">Resources</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/share/1AVzqr1YQU/" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3H13.5V8.5c0-.9.25-1.5 1.55-1.5H16.5V4.35C16.2 4.3 15.2 4.2 14 4.2c-2.4 0-4 1.45-4 4.1V10.5H7.5v3H10V21h3.5z"/></svg>
+        </a>
+        <a href="https://instagram.com/ugofunmi1" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="0.8" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Radiance Plus Educational Resource. All rights reserved. ... adding value.</span>
+      <span>Designed for educators, everywhere — by Tahir Adeleye.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-x" id="lbX" aria-label="Close">&times;</button>
+  <button class="lb-p" id="lbP" aria-label="Previous photo">&#8249;</button>
+  <img id="lbImg" alt="">
+  <div class="lb-cap" id="lbCap"></div>
+  <div class="lb-count" id="lbCount"></div>
+  <button class="lb-n" id="lbN" aria-label="Next photo">&#8250;</button>
+</div>
+
+<script>
+  /* =====================================================================
+     ADD YOUR PHOTOS HERE
+     1. Upload each photo into a folder called  gallery  in the repo.
+        (Shrink big phone photos first, about 1200px wide is plenty.)
+     2. Add one line per photo to PHOTOS below, using this pattern:
+        { src:'gallery/books-6.jpg', cat:'Books', w:1600, h:1066, caption:'A short caption' },
+     3. w and h are the photo's width and height in pixels (right-click the file > Properties > Details). They keep the page from jumping while photos load. 'cat' must match a name in CATEGORIES. Only categories that have
+        photos show up as tabs. Photos appear in the order listed.
+     ===================================================================== */
+  const CATEGORIES = ['Books', 'Toys & Learning Materials', 'Teens Ministry', 'Trainings & Events', 'Speaking & Awards'];
+
+  const PHOTOS = [
+    { src:'gallery/toys-1.jpg', cat:'Toys & Learning Materials', w:1600, h:1066, caption:'Learning games, flash cards and practice books' },
+    { src:'gallery/books-1.jpg', cat:'Books', w:1600, h:900, caption:'Colourful workbooks and inspiring reads' },
+    { src:'gallery/toys-2.jpg', cat:'Toys & Learning Materials', w:1600, h:1066, caption:'Wooden clock puzzle, board games and learning laptops' },
+    { src:'gallery/books-2.jpg', cat:'Books', w:1600, h:900, caption:'Faith books and novels' },
+    { src:'gallery/toys-3.jpg', cat:'Toys & Learning Materials', w:1066, h:1600, caption:'Wipe-clean alphabet flash cards' },
+    { src:'gallery/books-3.jpg', cat:'Books', w:1600, h:1066, caption:'Bibles, dictionaries and reference books' },
+    { src:'gallery/toys-4.jpg', cat:'Toys & Learning Materials', w:1600, h:1067, caption:'Early education card device' },
+    { src:'gallery/books-4.jpg', cat:'Books', w:1600, h:1066, caption:'Workbooks and inspirational books' },
+    { src:'gallery/toys-5.jpg', cat:'Toys & Learning Materials', w:1600, h:1511, caption:'Wooden jigsaw puzzle' },
+    { src:'gallery/books-5.jpg', cat:'Books', w:1066, h:1600, caption:'Dictionaries, thesauruses and novels' },
+    { src:'gallery/toys-6.jpg', cat:'Toys & Learning Materials', w:1066, h:1600, caption:'Jigsaw puzzles and novels' },
+    { src:'gallery/award-1.jpg', cat:'Speaking & Awards', w:1066, h:1600, caption:'Facilitator of the Year Award, Beyond Success Program, FCT (9 December 2023)' },
+    { src:'gallery/event-1.jpg', cat:'Speaking & Awards', w:1270, h:1600, caption:'A moment from a Radiance Plus event' },
+    // Held back until the child's parent or guardian has agreed to the photo being shown online.
+    // To show it: delete the two slashes at the start of the line below, upload hold-back/toys-7.jpg as gallery/toys-7.jpg.
+    // { src:'gallery/toys-7.jpg', cat:'Toys & Learning Materials', w:900, h:1600, caption:'A young customer with a teddy bear' },
+  ];
+  /* ===================================================================== */
+
+  const $ = id => document.getElementById(id);
+  const grid = $('galGrid'), tabs = $('galTabs'), empty = $('galEmpty');
+  let current = 'All', shown = [], idx = 0, ok = [];
+
+  // header + mobile menu
+  const header = $('site-header');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll); onScroll();
+  $('burgerBtn').addEventListener('click', () => $('mobileMenu').classList.add('open'));
+  $('closeMenu').addEventListener('click', () => $('mobileMenu').classList.remove('open'));
+  $('mobileMenu').querySelectorAll('a').forEach(a => a.addEventListener('click', () => $('mobileMenu').classList.remove('open')));
+
+  // keep only photos that actually load
+  Promise.all(PHOTOS.map(p => new Promise(res => {
+    const im = new Image(); im.onload = () => res(p); im.onerror = () => res(null); im.src = p.src;
+  }))).then(list => { ok = list.filter(Boolean); build(); });
+
+  function build(){
+    if(!ok.length){ empty.style.display = 'block'; grid.style.display = 'none'; tabs.style.display = 'none'; return; }
+    const cats = CATEGORIES.filter(c => ok.some(p => p.cat === c));
+    const names = cats.length > 1 ? ['All'].concat(cats) : [];
+    names.forEach(n => {
+      const b = document.createElement('button');
+      b.className = 'gal-tab' + (n === 'All' ? ' on' : ''); b.type = 'button'; b.textContent = n;
+      b.setAttribute('role','tab');
+      b.addEventListener('click', () => { current = n; [].forEach.call(tabs.children, t => t.classList.toggle('on', t === b)); render(); });
+      tabs.appendChild(b);
+    });
+    if(!names.length) tabs.style.display = 'none';
+    render();
+  }
+
+  function render(){
+    shown = ok.filter(p => current === 'All' || p.cat === current);
+    grid.innerHTML = '';
+    shown.forEach((p,i) => {
+      const b = document.createElement('button'); b.className = 'gal-item'; b.type = 'button';
+      b.setAttribute('aria-label', 'Open photo: ' + (p.caption || p.cat));
+      const im = document.createElement('img'); im.src = p.src; im.alt = p.caption || p.cat; im.loading = 'lazy'; im.decoding = 'async'; if(p.w && p.h){ im.width = p.w; im.height = p.h; }
+      b.appendChild(im);
+      if(p.caption){ const s = document.createElement('span'); s.textContent = p.caption; b.appendChild(s); }
+      b.addEventListener('click', () => openLb(i));
+      grid.appendChild(b);
+    });
+  }
+
+  // lightbox
+  const lb = $('lb'); let last = null;
+  function showLb(i){
+    idx = (i + shown.length) % shown.length; const p = shown[idx];
+    $('lbImg').src = p.src; $('lbImg').alt = p.caption || p.cat;
+    $('lbCap').textContent = p.caption || '';
+    $('lbCount').textContent = (idx + 1) + ' / ' + shown.length;
+  }
+  function openLb(i){ last = document.activeElement; showLb(i); lb.classList.add('open'); document.body.style.overflow = 'hidden'; $('lbX').focus();
+    const multi = shown.length > 1; $('lbP').style.display = $('lbN').style.display = multi ? '' : 'none'; }
+  function closeLb(){ lb.classList.remove('open'); document.body.style.overflow = ''; if(last && last.focus) last.focus(); }
+  $('lbX').addEventListener('click', closeLb);
+  $('lbP').addEventListener('click', () => showLb(idx - 1));
+  $('lbN').addEventListener('click', () => showLb(idx + 1));
+  lb.addEventListener('click', e => { if(e.target === lb) closeLb(); });
+  document.addEventListener('keydown', e => {
+    if(!lb.classList.contains('open')) return;
+    if(e.key === 'Escape') closeLb();
+    if(e.key === 'ArrowLeft') showLb(idx - 1);
+    if(e.key === 'ArrowRight') showLb(idx + 1);
+  });
+  let sx = null;
+  lb.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, {passive:true});
+  lb.addEventListener('touchend', e => {
+    if(sx === null) return; const dx = e.changedTouches[0].clientX - sx; sx = null;
+    if(Math.abs(dx) > 50 && shown.length > 1) showLb(idx + (dx < 0 ? 1 : -1));
+  });
+</script>
+</body>
+</html>
